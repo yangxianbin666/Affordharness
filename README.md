@@ -7,7 +7,7 @@
   <strong>Shan Zhang</strong><sup>4</sup>,
   <strong>Yifan Xu</strong><sup>5</sup>,
   <strong>Yaguang Song</strong><sup>1,2,3</sup>,
-  <strong>Xiaoshan Yang</strong><sup>1,2,3</sup>,
+  <strong>Xiaoshan Yang</strong><sup>1,2,3*</sup>,
   <strong>Changsheng Xu</strong><sup>1,2,3</sup>
 </p>
 
@@ -16,7 +16,8 @@
   <sup>2</sup>Peng Cheng Laboratory &nbsp;&nbsp;
   <sup>3</sup>School of Artificial Intelligence, University of Chinese Academy of Sciences<br/>
   <sup>4</sup>Adelaide University &nbsp;&nbsp;
-  <sup>5</sup>King Abdullah University of Science and Technology (KAUST)
+  <sup>5</sup>King Abdullah University of Science and Technology (KAUST)<br/>
+  <sup>*</sup>Corresponding author
 </p>
 
 <p>
@@ -38,7 +39,7 @@
 ## Overview
 
 <div align="center">
-  <img src="assets/overview.png" alt="Overview of AffordHarness" width="95%"/>
+  <img src="overview.png" alt="Overview of AffordHarness" width="95%"/>
 </div>
 
 ### Abstract
@@ -84,4 +85,4 @@ We thank the authors of [SceneFun3D](https://github.com/SceneFun3D/scenefun3d), 
 
 ## Contact
 
-For questions regarding the paper or upcoming code release, please contact Xianbin Yang at `yangxianbin2025@ia.ac.cn` or open an issue in this repository.
+For questions regarding the paper or upcoming code release, please contact `yangxianbin2025@ia.ac.cn` or open an issue in this repository.
