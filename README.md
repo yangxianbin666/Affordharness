@@ -6,7 +6,7 @@
   <strong>Xianbin Yang</strong><sup>1,2,3</sup>,
   <strong>Shan Zhang</strong><sup>4</sup>,
   <strong>Yifan Xu</strong><sup>5</sup>,
-  <strong>Yaguang Song</strong><sup>1,2,3</sup>,
+  <strong>Yaguang Song</strong><sup>2</sup>,
   <strong>Xiaoshan Yang</strong><sup>1,2,3*</sup>,
   <strong>Changsheng Xu</strong><sup>1,2,3</sup>
 </p>
